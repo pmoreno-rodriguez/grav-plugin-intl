@@ -1,0 +1,39 @@
+{
+    "name": "getgrav/grav-plugin-intl",
+    "type": "grav-plugin",
+    "description": "Adds internationalization (i18n) Twig filters and functions to Grav using symfony/intl",
+    "keywords": ["grav", "plugin", "intl", "i18n", "internationalization", "locale", "twig", "currency", "number", "date"],
+    "homepage": "https://github.com/getgrav/grav-plugin-intl",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Trilby Media, LLC",
+            "email": "hello@trilby.media",
+            "homepage": "https://trilby.media"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/getgrav/grav-plugin-intl/issues",
+        "docs": "https://github.com/getgrav/grav-plugin-intl/blob/main/README.md"
+    },
+    "require": {
+        "php": ">=7.3.6",
+        "ext-intl": "*",
+        "symfony/intl": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Grav\\Plugin\\Intl\\": "classes/"
+        },
+        "classmap": [
+            "intl.php"
+        ]
+    },
+    "config": {
+        "platform": {
+            "php": "7.3.6"
+        },
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

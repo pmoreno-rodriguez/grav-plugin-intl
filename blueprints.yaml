@@ -1,0 +1,54 @@
+name: Intl
+slug: intl
+type: plugin
+version: 1.0.0
+description: Adds locale-aware Twig filters and functions (number, currency and date formatting, plus localized country, language, locale, currency and timezone names) powered by symfony/intl.
+icon: language
+author:
+  name: Trilby Media, LLC
+  email: hello@trilby.media
+  url: https://trilby.media
+homepage: https://github.com/getgrav/grav-plugin-intl
+keywords: grav, plugin, intl, i18n, internationalization, localization, locale, twig, currency, number, date, format
+bugs: https://github.com/getgrav/grav-plugin-intl/issues
+docs: https://github.com/getgrav/grav-plugin-intl/blob/main/README.md
+license: MIT
+
+compatibility:
+  grav: ['1.7', '2.0']
+
+dependencies:
+  - { name: grav, version: '>=1.7.0' }
+  - { name: php, version: '>=7.3.6' }
+  - { name: php-intl }
+
+form:
+  validation: strict
+  fields:
+    enabled:
+      type: toggle
+      label: PLUGIN_INTL.PLUGIN_STATUS
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    default_locale:
+      type: text
+      label: PLUGIN_INTL.DEFAULT_LOCALE
+      help: PLUGIN_INTL.DEFAULT_LOCALE_HELP
+      placeholder: en_US
+      default: ''
+
+    info_section:
+      type: section
+      title: PLUGIN_INTL.AVAILABLE_HELPERS
+      underline: true
+
+    info:
+      type: display
+      markdown: true
+      content: PLUGIN_INTL.AVAILABLE_HELPERS_CONTENT

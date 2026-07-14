@@ -1,0 +1,2 @@
+enabled: true
+default_locale: ''      # Fallback locale for filters/functions that get no explicit locale (e.g. 'en', 'fr_FR'). Empty = PHP/server default.
