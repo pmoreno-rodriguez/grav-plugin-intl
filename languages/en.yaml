@@ -1,7 +1,6 @@
-en:
-  PLUGIN_INTL:
-    PLUGIN_STATUS: Plugin Status
-    DEFAULT_LOCALE: Default Locale
-    DEFAULT_LOCALE_HELP: "Fallback locale used by every filter and function that is not given an explicit locale, for example <code>en_US</code> or <code>fr_FR</code>. Leave empty to use PHP's default locale (derived from the active Grav language and your server configuration)."
-    AVAILABLE_HELPERS: Available Twig Helpers
-    AVAILABLE_HELPERS_CONTENT: "This plugin registers the standard Intl Twig helpers.<br><br><strong>Filters:</strong> <code>country_name</code>, <code>currency_name</code>, <code>currency_symbol</code>, <code>language_name</code>, <code>locale_name</code>, <code>timezone_name</code>, <code>format_currency</code>, <code>format_number</code>, <code>format_*_number</code>, <code>format_datetime</code>, <code>format_date</code>, <code>format_time</code>, <code>format_list</code>.<br><br><strong>Functions:</strong> <code>country_names()</code>, <code>currency_names()</code>, <code>language_names()</code>, <code>locale_names()</code>, <code>script_names()</code>, <code>timezone_names()</code>, <code>country_timezones()</code>.<br><br>See the plugin README for full usage and examples."
+PLUGIN_INTL:
+  PLUGIN_STATUS: Plugin Status
+  DEFAULT_LOCALE: Default Locale
+  DEFAULT_LOCALE_HELP: "Fallback locale used by every filter and function that is not given an explicit locale, for example <code>en_US</code> or <code>fr_FR</code>. Leave empty to use PHP's default locale (derived from the active Grav language and your server configuration)."
+  AVAILABLE_HELPERS: Available Twig Helpers
+  AVAILABLE_HELPERS_CONTENT: "This plugin registers the standard Intl Twig helpers.<br><br><strong>Filters:</strong> <code>country_name</code>, <code>currency_name</code>, <code>currency_symbol</code>, <code>language_name</code>, <code>locale_name</code>, <code>timezone_name</code>, <code>format_currency</code>, <code>format_number</code>, <code>format_*_number</code>, <code>format_datetime</code>, <code>format_date</code>, <code>format_time</code>, <code>format_list</code>.<br><br><strong>Functions:</strong> <code>country_names()</code>, <code>currency_names()</code>, <code>language_names()</code>, <code>locale_names()</code>, <code>script_names()</code>, <code>timezone_names()</code>, <code>country_timezones()</code>.<br><br>See the plugin README for full usage and examples."
