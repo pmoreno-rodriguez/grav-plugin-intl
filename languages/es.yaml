@@ -1,0 +1,6 @@
+PLUGIN_INTL:
+  PLUGIN_STATUS: Estado del Complemento
+  DEFAULT_LOCALE: Configuración Regional Predeterminada
+  DEFAULT_LOCALE_HELP: "Configuración regional de respaldo utilizada por todos los filtros y funciones que no reciben una configuración regional explícita, por ejemplo <code>es_ES</code> o <code>fr_FR</code>. Dejar vacío para usar la configuración regional predeterminada de PHP (derivada del idioma activo de Grav y la configuración del servidor)."
+  AVAILABLE_HELPERS: Ayudantes Twig Disponibles
+  AVAILABLE_HELPERS_CONTENT: "Este complemento registra los ayudantes Twig de Intl estándar.<br><br><strong>Filtros:</strong> <code>country_name</code>, <code>currency_name</code>, <code>currency_symbol</code>, <code>language_name</code>, <code>locale_name</code>, <code>timezone_name</code>, <code>format_currency</code>, <code>format_number</code>, <code>format_*_number</code>, <code>format_datetime</code>, <code>format_date</code>, <code>format_time</code>, <code>format_list</code>.<br><br><strong>Funciones:</strong> <code>country_names()</code>, <code>currency_names()</code>, <code>language_names()</code>, <code>locale_names()</code>, <code>script_names()</code>, <code>timezone_names()</code>, <code>country_timezones()</code>.<br><br>Consulta el archivo README del complemento para obtener instrucciones de uso completo y ejemplos."
